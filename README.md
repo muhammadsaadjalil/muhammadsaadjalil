@@ -24,6 +24,13 @@ As **Founder & CEO of [Hello Future Technologies](https://github.com/hellofuture
 
 My focus connects **digital strategy, professional development, entrepreneurship and civic engagement**.
 
+<details>
+<summary><strong>Original marketing dashboard animation</strong></summary>
+
+![Animated marketing dashboard with illustrative campaign figures](assets/marketing-dashboard.gif)
+
+</details>
+
 ## Experience and affiliations
 
 <img src="assets/premium/experience.svg" width="100%" alt="Professional experience and leadership" />
