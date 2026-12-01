@@ -1,4 +1,4 @@
-name: Update profile contribution animation
+name: Update profile graphics
 
 on:
   workflow_dispatch:
@@ -8,12 +8,13 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile-snake.yml"
+      - "scripts/generate_profile_cards.py"
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-snake
+  group: profile-graphics
   cancel-in-progress: false
 
 jobs:
@@ -21,15 +22,30 @@ jobs:
     if: github.repository_owner == 'muhammadsaadjalil'
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate repository statistics cards
+        run: python scripts/generate_profile_cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_CARD_DIR: dist
+
       - name: Generate light and dark contribution graphics
         uses: Platane/snk/svg-only@v3
+        continue-on-error: true
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish generated graphics to output branch
+      - name: Publish graphics to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
