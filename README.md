@@ -6,11 +6,13 @@
 
 <br />
 
-<a href="https://saadabbasi.pk/"><img src="https://img.shields.io/badge/PORTFOLIO-saadabbasi.pk-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/muhammad-saad-jalil/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/hellofuturetechnologies"><img src="https://img.shields.io/badge/HFT-Projects-0B1B3A?style=for-the-badge&logo=github&logoColor=white" alt="Hello Future Technologies" /></a>
-<a href="https://calendly.com/muhammadsaadjalil/30min"><img src="https://img.shields.io/badge/CONSULTATION-Book_a_session-087F75?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a consultation" /></a>
-<a href="mailto:contact@saadabbasi.pk"><img src="https://img.shields.io/badge/EMAIL-Get_in_touch-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p>
+<a href="https://saadabbasi.pk/"><img src="assets/premium/buttons/portfolio.svg" width="140" height="44" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/muhammad-saad-jalil/"><img src="assets/premium/buttons/linkedin.svg" width="140" height="44" alt="LinkedIn" /></a>
+<a href="https://github.com/hellofuturetechnologies"><img src="assets/premium/buttons/projects.svg" width="140" height="44" alt="HFT Projects" /></a>
+<a href="https://calendly.com/muhammadsaadjalil/30min"><img src="assets/premium/buttons/consultation.svg" width="140" height="44" alt="Book a session" /></a>
+<a href="mailto:contact@saadabbasi.pk"><img src="assets/premium/buttons/email.svg" width="140" height="44" alt="Email me" /></a>
+</p>
 
 </div>
 
