@@ -1,148 +1,99 @@
-<div align="center">
+# Muhammad Saad Jalil
 
-<a href="https://saadabbasi.pk/">
-  <img src="assets/premium/header.svg" width="100%" alt="Muhammad Saad Jalil — Entrepreneur, digital strategist, technology enthusiast; Founder and CEO of Hello Future Technologies" />
-</a>
+**Digital Marketing Consultant · Trainer · Entrepreneur**
 
-<br />
+Founder & CEO of [Hello Future Technologies](https://github.com/hellofuturetechnologies) · Lahore, Pakistan
 
-<a href="https://saadabbasi.pk/"><img src="https://img.shields.io/badge/PORTFOLIO-saadabbasi.pk-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/muhammad-saad-jalil/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/hellofuturetechnologies"><img src="https://img.shields.io/badge/HFT-Projects-0B1B3A?style=for-the-badge&logo=github&logoColor=white" alt="Hello Future Technologies" /></a>
-<a href="https://calendly.com/muhammadsaadjalil/30min"><img src="https://img.shields.io/badge/CONSULTATION-Book_a_session-087F75?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a consultation" /></a>
-<a href="mailto:contact@saadabbasi.pk"><img src="https://img.shields.io/badge/EMAIL-Get_in_touch-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+[Portfolio](https://saadabbasi.pk/) · [LinkedIn](https://www.linkedin.com/in/muhammad-saad-jalil/) · [Book a consultation](https://calendly.com/muhammadsaadjalil/30min)
 
-</div>
+![Digital strategy, connected ideas, and sustainable progress](assets/profile/strategy-banner.svg)
 
-## About me
+I help businesses and professionals strengthen their digital presence through marketing, SEO, training, and business consulting. I lead Hello Future Technologies and share practical tools for marketers, researchers, and small businesses.
 
-<img src="assets/premium/about.svg" width="100%" alt="About Muhammad Saad Jalil and his work" />
+## What I work on
 
-I'm a **Digital Marketing Consultant, Trainer and Entrepreneur** based in **Lahore, Pakistan**.
+- **Digital strategy & marketing** — Search visibility, campaign planning, social media, and marketing analytics.
+- **Training & consulting** — Digital skills, professional development, and business strategy.
+- **Entrepreneurship & community** — Building HFT, supporting businesses, and contributing to youth and volunteer initiatives.
 
-As **Founder & CEO of [Hello Future Technologies](https://github.com/hellofuturetechnologies)**, I help businesses and professionals strengthen their digital presence through digital marketing, SEO, training, business consulting and practical technology. Here on GitHub, I share useful tools for marketers, researchers and small businesses.
+## Selected work
 
-My focus connects **digital strategy, professional development, entrepreneurship and civic engagement**.
+### BEAIGA · Fashion e-commerce
+
+A project from Hello Future Technologies’ portfolio: a fashion storefront bringing product collections, offers, brand storytelling, and customer-care information together.
+
+The live website credits HFT for development.
+
+[Visit BEAIGA →](https://www.beaiga.com/)
+
+### Survey Data Checker · Research utility
+
+Review survey exports, flag potential data-quality issues, document corrections, and prepare an SPSS import script.
+
+[Explore the project](https://github.com/muhammadsaadjalil/survey-data-checker) · [Read the usage guide](https://github.com/muhammadsaadjalil/survey-data-checker#readme)
+
+### Campaign Link Builder · Marketing utility
+
+Build tagged URLs for multiple marketing channels and export your campaign links as a CSV.
+
+[Open the tool](https://hellofuturetechnologies.github.io/campaign-link-builder/) · [View source](https://github.com/hellofuturetechnologies/campaign-link-builder)
+
+### Marketing Metrics Calculator · Campaign analytics
+
+Calculate CTR, CPC, CPM, CPL, CPA, conversion rate, and ROAS from campaign totals.
+
+[Open the tool](https://hellofuturetechnologies.github.io/marketing-metrics-calculator/) · [View source](https://github.com/hellofuturetechnologies/marketing-metrics-calculator)
 
 <details>
-<summary><strong>Original marketing dashboard animation</strong></summary>
+<summary><strong>More tools & organisational projects</strong></summary>
+
+- [CSV Quick Check](https://hellofuturetechnologies.github.io/csv-quick-check/) — Review blank cells and exact duplicate rows.
+- [Social Media Image Resizer](https://hellofuturetechnologies.github.io/social-media-image-resizer/) — Crop, resize, and download images in your browser.
+- [Developer Playground](https://github.com/muhammadsaadjalil/developer-playground) — Python utilities for text, JSON, CSV, and SHA-256 workflows. [Release v1.0.0](https://github.com/muhammadsaadjalil/developer-playground/releases/tag/v1.0.0).
+
+My wider organisational portfolio includes RB Ventures, VLG E-Voting, VLG Letter Management, and HFT Books. Some repositories are private; descriptions do not imply public source-code access.
+
+</details>
+
+## Experience & affiliations
+
+- **Hello Future Technologies** — Founder & CEO.
+- **Volunteers Leading Governance (VLG)** — Volunteer Management Officer.
+- **Sitara-o-Hilal Foundation (SHF)** — Volunteer Management Officer.
+- **International Global Network** — Former Ambassador.
+- **TIDE Digitalize** — Former Marketing Manager.
+
+Find more about my professional work at [saadabbasi.pk](https://saadabbasi.pk/).
+
+<details>
+<summary><strong>Marketing dashboard animation</strong></summary>
+
+The figures in this animation are illustrative.
 
 ![Animated marketing dashboard with illustrative campaign figures](assets/marketing-dashboard.gif)
 
 </details>
 
-## Experience and affiliations
-
-<img src="assets/premium/experience.svg" width="100%" alt="Professional experience and leadership" />
-
-| Organisation | Role |
-| :-- | :-- |
-| [Hello Future Technologies](https://github.com/hellofuturetechnologies) | Founder & CEO |
-| Volunteers Leading Governance (VLG) | Volunteer Management Officer |
-| Sitara-o-Hilal Foundation (SHF) | Volunteer Management Officer |
-| International Global Network | Former Ambassador |
-| TIDE Digitalize | Former Marketing Manager |
-
-## Featured projects
-
-<img src="assets/premium/projects.svg" width="100%" alt="Featured projects and software tools" />
-
-### BEAIGA — Fashion e-commerce
-
-**Fashion e-commerce · Hello Future Technologies**
-
-[BEAIGA](https://www.beaiga.com/) is a contemporary fashion brand with an online storefront for customers in Pakistan. The website publicly credits Hello Future Technologies for its development.
-
-- Product discovery through clothing categories and curated collections.
-- Featured products, visible pricing and promotional offers.
-- Brand storytelling, sizing, shipping, returns and ordering information.
-- Newsletter sign-up for new arrivals.
-
-**Outcome:** A live branded storefront bringing discovery, promotions and customer information together. *Featured from my company's portfolio; sales and conversion claims are intentionally not made.*
-
-[**Visit BEAIGA**](https://www.beaiga.com/)
-
-### Practical tools
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://hellofuturetechnologies.github.io/campaign-link-builder/"><img src="assets/campaign-preview.svg" width="100%" alt="Campaign Link Builder preview" /></a>
-  <strong>Campaign Link Builder</strong><p>Build tagged campaign URLs and export them as CSV.</p>
-  <a href="https://hellofuturetechnologies.github.io/campaign-link-builder/">Live tool</a> · <a href="https://github.com/hellofuturetechnologies/campaign-link-builder">Source</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://hellofuturetechnologies.github.io/marketing-metrics-calculator/"><img src="assets/metrics-preview.svg" width="100%" alt="Marketing Metrics Calculator preview" /></a>
-  <strong>Marketing Metrics Calculator</strong><p>Calculate CTR, CPC, CPM, CPL, CPA, conversion rate and ROAS.</p>
-  <a href="https://hellofuturetechnologies.github.io/marketing-metrics-calculator/">Live tool</a> · <a href="https://github.com/hellofuturetechnologies/marketing-metrics-calculator">Source</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/muhammadsaadjalil/survey-data-checker"><img src="assets/survey-preview.svg" width="100%" alt="Survey Data Checker preview" /></a>
-  <strong>Survey Data Checker</strong><p>Review flagged survey responses, document corrections and generate an SPSS import script.</p>
-  <a href="https://github.com/muhammadsaadjalil/survey-data-checker">Project</a> · <a href="https://github.com/muhammadsaadjalil/survey-data-checker#readme">Guide</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/muhammadsaadjalil/developer-playground"><img src="https://img.shields.io/badge/PYTHON-Developer_Playground-0B1B3A?style=for-the-badge&logo=python&logoColor=white" alt="Developer Playground" /></a>
-  <p><strong>Developer Playground</strong></p><p>Dependency-free utilities for text, JSON, CSV and SHA-256 workflows.</p>
-  <a href="https://github.com/muhammadsaadjalil/developer-playground">Repository</a> · <a href="https://github.com/muhammadsaadjalil/developer-playground/releases/tag/v1.0.0">Release v1.0.0</a>
-</td>
-</tr>
-</table>
-
-**Other HFT tools:** [CSV Quick Check](https://hellofuturetechnologies.github.io/csv-quick-check/) · [Social Media Image Resizer](https://hellofuturetechnologies.github.io/social-media-image-resizer/)
-
 <details>
-<summary><strong>Selected organisational projects</strong></summary>
+<summary><strong>GitHub activity & contribution animation</strong></summary>
 
-| Project | Purpose |
-| :-- | :-- |
-| Hello Future Technologies website | Company services and content |
-| BEAIGA Store | E-commerce and ordering workflows |
-| RB Ventures | Institutional website and content management |
-| VLG E-Voting Portal | Election management and voting workflows |
-| VLG Letter Management | Internal records and documents |
-| HFT Books | Accounting and financial reporting |
+![GitHub public repository statistics](https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-overview.svg)
 
-Some organisational repositories are private. Project descriptions above do not imply their source code is public.
+![Public repositories by primary programming language](https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-languages.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-snake.svg" alt="GitHub contribution snake animation" />
+</picture>
+
+Activity graphics are generated by this repository’s GitHub Actions workflow.
 
 </details>
 
-## Tools and areas of work
+## Let’s connect
 
-<img src="assets/premium/stack.svg" width="100%" alt="Strategy, software and execution" />
+For marketing, training, consulting, and business collaboration:
 
-| Area | Focus |
-| :-- | :-- |
-| Digital marketing & SEO | Search visibility, social media, campaigns and growth strategy |
-| Training & consulting | Digital skills, professional development and business consulting |
-| Web platforms | Business websites, e-commerce and operational tools |
-| Research & data tools | Survey-data review, data preparation and practical utilities |
-| Community & leadership | Volunteer management and youth engagement |
+**[Email me](mailto:contact@saadabbasi.pk)** · **[Book a consultation](https://calendly.com/muhammadsaadjalil/30min)**
 
-**Tools represented in my public work:** Python · CSV/data utilities · Git and GitHub · web platform workflows · marketing analytics.
-
-## GitHub activity
-
-<div align="center">
-
-<a href="https://github.com/muhammadsaadjalil"><img src="https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-overview.svg" height="175" alt="GitHub public repository statistics" /></a>
-<a href="https://github.com/muhammadsaadjalil"><img src="https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-languages.svg" height="175" alt="Public repositories by primary programming language" /></a>
-
-<!-- Contribution animation is generated on the output branch after the workflow runs. -->
-<img src="https://raw.githubusercontent.com/muhammadsaadjalil/muhammadsaadjalil/output/github-snake.svg" width="100%" alt="Automatically updated GitHub contribution snake; available after workflow is enabled" />
-
-</div>
-
-<sub>Statistics and language cards are generated from GitHub's API by this repository's daily workflow and published to its `output` branch. These images will appear after the first successful workflow run. The contribution snake is generated by the same workflow.</sub>
-
-## Get in touch
-
-<img src="assets/premium/footer.svg" width="100%" alt="Let's connect with Muhammad Saad Jalil" />
-
-<div align="center">
-
-[**Portfolio**](https://saadabbasi.pk/) · [**LinkedIn**](https://www.linkedin.com/in/muhammad-saad-jalil/) · [**Book a consultation**](https://calendly.com/muhammadsaadjalil/30min) · [**Email**](mailto:contact@saadabbasi.pk) · [**Hello Future Technologies**](https://github.com/hellofuturetechnologies)
-
-</div>
+[Portfolio](https://saadabbasi.pk/) · [LinkedIn](https://www.linkedin.com/in/muhammad-saad-jalil/) · [Hello Future Technologies](https://github.com/hellofuturetechnologies)
